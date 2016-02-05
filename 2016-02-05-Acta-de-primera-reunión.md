@@ -2,7 +2,8 @@
 
 ## Lista de participantes
 
-Darío Víctor
+* Darío 
+* Víctor
 
 ## Acuerdos tomados
 
